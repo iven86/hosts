@@ -1199,6 +1199,7 @@
 0.0.0.0 90pictures.com
 0.0.0.0 90plan.ovh.net
 0.0.0.0 911promotion.com
+0.0.0.0 914trk.com
 0.0.0.0 922.hittail.com
 0.0.0.0 9310.searchmiracle.com
 0.0.0.0 93367.hittail.com
@@ -29809,6 +29810,7 @@
 0.0.0.0 secretarea.net
 0.0.0.0 secretfilez.com
 0.0.0.0 secrethotgames.com
+0.0.0.0 secretnot.com
 0.0.0.0 secretosarevelar.com
 0.0.0.0 secretservice.com
 0.0.0.0 secretspiders.com
@@ -33579,6 +33581,7 @@
 0.0.0.0 ua4.hit.stat24.com
 0.0.0.0 ua5.hit.stat24.com
 0.0.0.0 uac.advertising.com
+0.0.0.0 uads.cc
 0.0.0.0 uadx.com
 0.0.0.0 uaid-linkage.imrworldwide.com
 0.0.0.0 uarating.com
