@@ -8294,12 +8294,14 @@
 0.0.0.0 agosar.com
 0.0.0.0 agp-one.net
 0.0.0.0 agpaving.com
+0.0.0.0 agt.p.360.cn
 0.0.0.0 agwebshots.112.2o7.net
 0.0.0.0 agyahooag.112.2o7.net
 0.0.0.0 ah-gb.marketgid.com
 0.0.0.0 ah-ha.com
 0.0.0.0 ah-me.com
 0.0.0.0 ah-v1.presage.io
+0.0.0.0 ahacdn.me
 0.0.0.0 ahalogy.com
 0.0.0.0 ahamembership.com
 0.0.0.0 aheadday.com
@@ -20285,6 +20287,7 @@
 0.0.0.0 grade.market.yandex.ru
 0.0.0.0 grafix.xxxcounter.com
 0.0.0.0 grafstat.ro
+0.0.0.0 grammarbaby.com
 0.0.0.0 grammy2014.streams24.tv
 0.0.0.0 grandeveryday.com
 0.0.0.0 grandfantasiahack.com
@@ -26532,6 +26535,7 @@
 0.0.0.0 otherprofit.com
 0.0.0.0 otheve.beacon.qq.com
 0.0.0.0 oticon.netminers.dk
+0.0.0.0 otidapi.com
 0.0.0.0 otracking.com
 0.0.0.0 ots.optimize.webtrends.com
 0.0.0.0 ottacknet.112.2o7.net
@@ -30100,6 +30104,7 @@
 0.0.0.0 serw.clicksor.com
 0.0.0.0 serw.myroitracking.com
 0.0.0.0 sesaonpass.sharezips.info
+0.0.0.0 session-replay.browser-intake-datadoghq.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 sessioncam.com
 0.0.0.0 sessionm.com
@@ -33708,6 +33713,7 @@
 0.0.0.0 unidentifiedanalytics.web.app
 0.0.0.0 unified.adsafeprotected.com
 0.0.0.0 unifiedbidding.ad.smaato.net
+0.0.0.0 unifybots.com
 0.0.0.0 unimhk.com
 0.0.0.0 unionxcase.com
 0.0.0.0 unique-skins.net
