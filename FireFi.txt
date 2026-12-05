@@ -219,6 +219,7 @@
 0.0.0.0 0nlyzoo.com
 0.0.0.0 0pencase.com
 0.0.0.0 0xsearch.com
+0.0.0.0 1-1ads.com
 0.0.0.0 1-2-free.com
 0.0.0.0 1-se.com
 0.0.0.0 1.cataloc.msk.ru
@@ -13062,7 +13063,6 @@
 0.0.0.0 cbstelevisiondistribution.112.2o7.net
 0.0.0.0 cbstv.us.intellitxt.com
 0.0.0.0 cbx.net
-0.0.0.0 cbzxy.com
 0.0.0.0 cc-cleanup.com
 0.0.0.0 cc.adingo.jp
 0.0.0.0 cc.chango.com
@@ -15225,7 +15225,6 @@
 0.0.0.0 cpxigen865632366955.s.moatpixel.com
 0.0.0.0 cpxinteractive.com
 0.0.0.0 cqcounter.com
-0.0.0.0 crabbychin.com
 0.0.0.0 crack4u.com
 0.0.0.0 crack7.com
 0.0.0.0 crackaapp.com
@@ -32162,7 +32161,6 @@
 0.0.0.0 tailsweep.se
 0.0.0.0 tajs.qq.com
 0.0.0.0 takehacks.com
-0.0.0.0 takethatad.com
 0.0.0.0 takru.com
 0.0.0.0 taletela.us.intellitxt.com
 0.0.0.0 tali.iad-03.braze.com
@@ -32678,7 +32676,6 @@
 0.0.0.0 tkportal.aotter.net
 0.0.0.0 tkr.yieldmo.com
 0.0.0.0 tls.dxsvr.com
-0.0.0.0 tls.telemetry.swe.quicinc.com
 0.0.0.0 tlvmedia.com
 0.0.0.0 tlx.3lift.com
 0.0.0.0 tm.br.de
