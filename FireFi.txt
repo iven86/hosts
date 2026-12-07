@@ -1322,6 +1322,7 @@
 0.0.0.0 a.foxreality.com
 0.0.0.0 a.fuel.tv
 0.0.0.0 a.gaytube.com
+0.0.0.0 a.gdfsnt.com
 0.0.0.0 a.giantrealm.com
 0.0.0.0 a.global.msads.net
 0.0.0.0 a.goember.com
