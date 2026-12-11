@@ -7069,7 +7069,6 @@
 0.0.0.0 adserver.sanomawsoy.fi
 0.0.0.0 adserver.saxonsoft.hu
 0.0.0.0 adserver.sciflicks.com
-0.0.0.0 adserver.scr.sk
 0.0.0.0 adserver.seniorfriendfinder.com
 0.0.0.0 adserver.sextracker.com
 0.0.0.0 adserver.shadow.snapads.com
@@ -8667,7 +8666,6 @@
 0.0.0.0 amgcase.com
 0.0.0.0 amgiftcards.com
 0.0.0.0 amhen.com.ru
-0.0.0.0 amidsttruly.com
 0.0.0.0 amigeek.com
 0.0.0.0 amigos.com
 0.0.0.0 amigosamores.com
@@ -8778,6 +8776,7 @@
 0.0.0.0 analytics.edgekey.net
 0.0.0.0 analytics.ext.go-tellm.com
 0.0.0.0 analytics.fairfax.com.au
+0.0.0.0 analytics.falais.com
 0.0.0.0 analytics.ff.avast.com
 0.0.0.0 analytics.findwhat.com
 0.0.0.0 analytics.foresee.com
@@ -16338,7 +16337,6 @@
 0.0.0.0 diamondores.com
 0.0.0.0 dianomi.com
 0.0.0.0 diapi.webgains.com
-0.0.0.0 dicecandies.com
 0.0.0.0 dickssportinggoods.demdex.net
 0.0.0.0 dicolol.ledicodi.com
 0.0.0.0 did.ijinshan.com
@@ -24951,6 +24949,7 @@
 0.0.0.0 moolahmedia.com
 0.0.0.0 moonetizer.com
 0.0.0.0 moons-cases.com
+0.0.0.0 moonwager.com
 0.0.0.0 mopub.com
 0.0.0.0 morebattery4u.com
 0.0.0.0 morefolks.com
