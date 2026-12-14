@@ -31006,6 +31006,7 @@
 0.0.0.0 sstatic1.histats.com
 0.0.0.0 sstats.adobe.com
 0.0.0.0 sstats.teenvogue.com
+0.0.0.0 sstrk.printemps.com
 0.0.0.0 ssum-sec.casalemedia.com
 0.0.0.0 ssum.casalemedia.com
 0.0.0.0 ssxd.mediav.com
@@ -32824,6 +32825,7 @@
 0.0.0.0 topsites.blogflux.com
 0.0.0.0 topsites.com.br
 0.0.0.0 topsocialite.us.intellitxt.com
+0.0.0.0 topsolutions.ttrk.io
 0.0.0.0 topspeed.us.intellitxt.com
 0.0.0.0 topstats.com
 0.0.0.0 toptechreviews.us.intellitxt.com
@@ -33370,7 +33372,9 @@
 0.0.0.0 trk.blamads.com
 0.0.0.0 trk.cetrk.com
 0.0.0.0 trk.clinch.co
+0.0.0.0 trk.cultura.com
 0.0.0.0 trk.enecto.com
+0.0.0.0 trk.gamebassadors.network
 0.0.0.0 trk.games-to-run123.com
 0.0.0.0 trk.hot-mob.com
 0.0.0.0 trk.in25app.com
@@ -33381,6 +33385,7 @@
 0.0.0.0 trk.superads.cn
 0.0.0.0 trk.techtarget.com
 0.0.0.0 trk.tidaltv.com
+0.0.0.0 trk.verify-session.com
 0.0.0.0 trk.vidible.tv
 0.0.0.0 trk.wdacashtrk.com
 0.0.0.0 trk1.avdlink.net
@@ -33392,6 +33397,7 @@
 0.0.0.0 trkn.us
 0.0.0.0 trkoptimizer.com
 0.0.0.0 trkpnt.ongage.net
+0.0.0.0 trkr.aso1.net
 0.0.0.0 trkweb.clinch.co
 0.0.0.0 trmit.com
 0.0.0.0 trouvermotdepassefacebook.com
@@ -34413,6 +34419,7 @@
 0.0.0.0 vt.myvisualiq.net
 0.0.0.0 vtracy.de
 0.0.0.0 vtrk.doubleverify.com
+0.0.0.0 vtrk.dv.tech
 0.0.0.0 vu.adschoom.com
 0.0.0.0 vu.veoxa.com
 0.0.0.0 vuclip.onecinema.us
