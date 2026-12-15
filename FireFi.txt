@@ -13183,7 +13183,6 @@
 0.0.0.0 cdn.bidvertiser.com
 0.0.0.0 cdn.bizible.com
 0.0.0.0 cdn.blisspointmedia.com
-0.0.0.0 cdn.bluebillywig.com
 0.0.0.0 cdn.blueconic.net
 0.0.0.0 cdn.bluecore.com
 0.0.0.0 cdn.boomtrain.com
@@ -36656,7 +36655,6 @@
 0.0.0.0 www.urlcash.net
 0.0.0.0 www.urpo.com
 0.0.0.0 www.usadserver.com
-0.0.0.0 www.usefomo.com
 0.0.0.0 www.usenetjunction.com
 0.0.0.0 www.usersonlinecounter.com
 0.0.0.0 www.usseek.com
