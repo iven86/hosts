@@ -7146,6 +7146,7 @@
 0.0.0.0 adserving.speedshiftmedia.com
 0.0.0.0 adserving.unibet.com
 0.0.0.0 adserving03.epi.es
+0.0.0.0 adservingfactory.com
 0.0.0.0 adservingfront.com
 0.0.0.0 adservinginternational.com
 0.0.0.0 adservingvpc-1239633584.eu-west-1.elb.amazonaws.com
@@ -17610,6 +17611,7 @@
 0.0.0.0 events-collector.spot.im
 0.0.0.0 events-eu.freshsuccess.com
 0.0.0.0 events-stream-svc.usw2.cordial.com
+0.0.0.0 events-temp.artlist.io
 0.0.0.0 events-us-east-1.ipredictive.com
 0.0.0.0 events-us-west-2.ipredictive.com
 0.0.0.0 events-us.freshsuccess.com
@@ -33508,6 +33510,7 @@
 0.0.0.0 tvonline.jozmovie.xyz
 0.0.0.0 tvpixel.com
 0.0.0.0 tvreel.us
+0.0.0.0 tvscipixel.com
 0.0.0.0 tvseries-cravings.info
 0.0.0.0 tvseriesfinale.us.intellitxt.com
 0.0.0.0 tvshowzonline.com
