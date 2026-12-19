@@ -8694,7 +8694,6 @@
 0.0.0.0 amplitude.com
 0.0.0.0 ampmetrics.techcrunch.com
 0.0.0.0 amprtc.media.net
-0.0.0.0 ampscamp.net
 0.0.0.0 ams.toxity.biz
 0.0.0.0 ams1-ib.adnxs.com
 0.0.0.0 amu-d.openx.net
@@ -8897,7 +8896,6 @@
 0.0.0.0 analytics.zendesk.com
 0.0.0.0 analytics.zg-api.com
 0.0.0.0 analytics.ziftsolutions.com
-0.0.0.0 analyticsapi.happypancake.net
 0.0.0.0 analyticssystems.net
 0.0.0.0 analyticsv2.dol.gr
 0.0.0.0 anamovies.com
@@ -15167,7 +15165,6 @@
 0.0.0.0 covert-case.com
 0.0.0.0 coverthunterpack.sharezips.info
 0.0.0.0 coverty.it
-0.0.0.0 cowbelltime.com
 0.0.0.0 cowboy.contextuads.com
 0.0.0.0 cowcotland.fr.intellitxt.com
 0.0.0.0 cox.deliveryengine.adswizz.com
@@ -16556,7 +16553,6 @@
 0.0.0.0 dopemobi.offerstrack.net
 0.0.0.0 doppler-coins.com
 0.0.0.0 doppler-roulette.com
-0.0.0.0 doqpm.click
 0.0.0.0 dot.wp.pl
 0.0.0.0 dota-dream.com
 0.0.0.0 dota-money24.com
@@ -21579,7 +21575,6 @@
 0.0.0.0 icydk.us.intellitxt.com
 0.0.0.0 icyhacks.com
 0.0.0.0 icysn0w.com
-0.0.0.0 icywinter.com
 0.0.0.0 id-cdn.effectivemeasure.net
 0.0.0.0 id-gmtdmp.mookie1.com
 0.0.0.0 id.analytics.glance.inmobi.com
@@ -21921,7 +21916,6 @@
 0.0.0.0 imimobile.com
 0.0.0.0 immanalytics.com
 0.0.0.0 immediatemedia.amp.permutive.com
-0.0.0.0 immensehoney.com
 0.0.0.0 immosct.wemfbox.ch
 0.0.0.0 imnotobsessed.us.intellitxt.com
 0.0.0.0 imonitor.nethost.cz
@@ -25635,6 +25629,7 @@
 0.0.0.0 newpsncodegenerator.com
 0.0.0.0 newpsncodegenerator.org
 0.0.0.0 newre-conversions.clickmeter.com
+0.0.0.0 news-bobeho.com
 0.0.0.0 news-cdn.site
 0.0.0.0 news-report24.com
 0.0.0.0 news-today.pw
@@ -26168,7 +26163,6 @@
 0.0.0.0 offers.affiliatetraction.com
 0.0.0.0 offers.cdn.natpal.com
 0.0.0.0 offers.gateway-lts450.com
-0.0.0.0 offers.ltsc-has.com
 0.0.0.0 offershare.org
 0.0.0.0 offersquest.directtrack.com
 0.0.0.0 office.ad1.ru
@@ -29190,6 +29184,7 @@
 0.0.0.0 s.moatpixel.com
 0.0.0.0 s.mobclix.com
 0.0.0.0 s.ntv.io
+0.0.0.0 s.ocado.com
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.po.st
 0.0.0.0 s.pubmine.com
@@ -29939,7 +29934,6 @@
 0.0.0.0 sendglobe.com
 0.0.0.0 sendhack.com
 0.0.0.0 sendlargefiles.biz
-0.0.0.0 sendmepixel.com
 0.0.0.0 sendmini.com
 0.0.0.0 sendshort.com
 0.0.0.0 sendukfile.com
@@ -30736,7 +30730,6 @@
 0.0.0.0 sombersquirrel.com
 0.0.0.0 sombersurprise.com
 0.0.0.0 somethingawful.us.intellitxt.com
-0.0.0.0 somniture.stuff.co.nz
 0.0.0.0 somoaudience.com
 0.0.0.0 sonar-iad.xx.fbcdn.net
 0.0.0.0 sonar.sociomantic.com
@@ -33054,6 +33047,7 @@
 0.0.0.0 tracker.brainsins.com
 0.0.0.0 tracker.bt.uol.com.br
 0.0.0.0 tracker.cdnbye.com
+0.0.0.0 tracker.clawodoo.com
 0.0.0.0 tracker.colatv88xb.cc
 0.0.0.0 tracker.databrain.com
 0.0.0.0 tracker.departapp.com
