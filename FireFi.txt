@@ -4497,13 +4497,11 @@
 0.0.0.0 ads-game-187f4.firebaseapp.com
 0.0.0.0 ads-i.focalink.com
 0.0.0.0 ads-img.mozilla.org
-0.0.0.0 ads-impressions.com
 0.0.0.0 ads-instrument.focalink.com
 0.0.0.0 ads-kurir.providus.rs
 0.0.0.0 ads-links.com
 0.0.0.0 ads-marketing-vivofs.vivo.com.cn
 0.0.0.0 ads-mediafin.adhese.com
-0.0.0.0 ads-monitor.xyz
 0.0.0.0 ads-nrc.adhese.com
 0.0.0.0 ads-pebblemedia.adhese.com
 0.0.0.0 ads-privacy-api.prd.mz.internal.unity3d.com
@@ -5819,7 +5817,6 @@
 0.0.0.0 ads.zedo.com
 0.0.0.0 ads.zepterads.com
 0.0.0.0 ads.zone-media.com
-0.0.0.0 ads.zorvec.name
 0.0.0.0 ads.ztod.com
 0.0.0.0 ads0.hpg.com.br
 0.0.0.0 ads0.hpg.ig.com.br
@@ -8137,7 +8134,6 @@
 0.0.0.0 affbeat.com
 0.0.0.0 affbuzzads.com
 0.0.0.0 affec.tv
-0.0.0.0 affectionknit.com
 0.0.0.0 affelix.com
 0.0.0.0 affilcrtopcolle.112.2o7.net
 0.0.0.0 affili.net
@@ -9823,7 +9819,6 @@
 0.0.0.0 ase.clmbtech.com
 0.0.0.0 aserv.motorsgate.com
 0.0.0.0 aserve.directorym.com
-0.0.0.0 asewlfjqwlflkew.com
 0.0.0.0 asgard.sharezips.info
 0.0.0.0 asgarddlc.sharezips.net
 0.0.0.0 ashanti.sexybabesx.com
@@ -11232,6 +11227,7 @@
 0.0.0.0 bluekai.com.edgekey.net
 0.0.0.0 bluelithium.com
 0.0.0.0 bluemongoose.com
+0.0.0.0 bluenest.net
 0.0.0.0 bluesquirrel.com
 0.0.0.0 bluestreak.com
 0.0.0.0 bluewhaleweb.com
@@ -13762,7 +13758,6 @@
 0.0.0.0 checkin101.com
 0.0.0.0 checkinonlinehere.com
 0.0.0.0 checkm8.com
-0.0.0.0 checkmyimp.com
 0.0.0.0 checkmystats.com.au
 0.0.0.0 checkskins.com
 0.0.0.0 checkstat.com
@@ -15765,7 +15760,6 @@
 0.0.0.0 cursevoice.epickeys.com
 0.0.0.0 curtaincows.com
 0.0.0.0 curveshore.com
-0.0.0.0 cushiondrum.com
 0.0.0.0 custom-blacklisted-tracking-example.com
 0.0.0.0 custom-wrs.api.responsys.net
 0.0.0.0 custom.yieldify.com
@@ -16410,7 +16404,6 @@
 0.0.0.0 disco.flashbannernow.com
 0.0.0.0 discountclick.com
 0.0.0.0 discountforest.com
-0.0.0.0 discover-tech.io
 0.0.0.0 discoveryplus.popin.cc
 0.0.0.0 discreetfield.com
 0.0.0.0 disney.demdex.net
@@ -25186,7 +25179,6 @@
 0.0.0.0 mtrcss.com
 0.0.0.0 mtree.com
 0.0.0.0 mtreexxx.net
-0.0.0.0 mtrtb.com
 0.0.0.0 mtrx.go.sonobi.com
 0.0.0.0 mtv.nuggad.net
 0.0.0.0 mtv3.spring-tns.net
@@ -25344,7 +25336,6 @@
 0.0.0.0 mytraff.com
 0.0.0.0 mytrustfile.com
 0.0.0.0 myvisualiq.net
-0.0.0.0 myweb3id.io
 0.0.0.0 mywebsearch.com
 0.0.0.0 mywellsfaronline.com
 0.0.0.0 myyjaosta.spring-tns.net
@@ -27341,7 +27332,6 @@
 0.0.0.0 plantsvszombies2download.me
 0.0.0.0 plantsvszombies2pc.com
 0.0.0.0 plantszombies.newzgames.com
-0.0.0.0 platc-tester.com
 0.0.0.0 platform-api.sharethis.com
 0.0.0.0 platform-cdn.sharethis.com
 0.0.0.0 platform.bidgear.com
@@ -30263,6 +30253,7 @@
 0.0.0.0 showbehind.com
 0.0.0.0 showmeflix.com
 0.0.0.0 showmovie.xyz
+0.0.0.0 shredform.com
 0.0.0.0 shrillspoon.com
 0.0.0.0 shrinkonce.com
 0.0.0.0 sht7.com
@@ -34315,7 +34306,6 @@
 0.0.0.0 virginmobile.122.2o7.net
 0.0.0.0 virtpal.net
 0.0.0.0 virtual-hack.fr
-0.0.0.0 virtualvincent.com
 0.0.0.0 virtumondo.com
 0.0.0.0 virtumundo.com
 0.0.0.0 virtus-voice.com
@@ -34819,6 +34809,7 @@
 0.0.0.0 wihack.com
 0.0.0.0 wiki.pinion.gg
 0.0.0.0 wikia-ads.wikia.com
+0.0.0.0 wikiquotations.com
 0.0.0.0 wildcard-ads-448740142.us-west-2.elb.amazonaws.com
 0.0.0.0 wildcard-ads-new-1653986885.us-east-1.elb.amazonaws.com
 0.0.0.0 wildcard.aniview.com.edgekey.net
