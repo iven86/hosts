@@ -30284,6 +30284,7 @@
 0.0.0.0 signalhq.com
 0.0.0.0 signalszone.com
 0.0.0.0 siliconera.us.intellitxt.com
+0.0.0.0 sillyconfusion.com
 0.0.0.0 sillyscrew.com
 0.0.0.0 silver-fir.cd.segmentapis.com
 0.0.0.0 silveragesoftware.com
