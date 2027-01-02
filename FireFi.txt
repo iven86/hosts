@@ -16404,6 +16404,7 @@
 0.0.0.0 disco.flashbannernow.com
 0.0.0.0 discountclick.com
 0.0.0.0 discountforest.com
+0.0.0.0 discover-tech.io
 0.0.0.0 discoveryplus.popin.cc
 0.0.0.0 discreetfield.com
 0.0.0.0 disney.demdex.net
